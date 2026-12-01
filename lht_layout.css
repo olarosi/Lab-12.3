@@ -1,19 +1,6 @@
 @charset "utf-8";
 
 
-/*
-   New Perspectives on HTML5 and CSS3, 8th Edition
-   Tutorial 10
-   Tutorial Case
-
-   Lyman Hall Theater Layout Style Sheet
-  
-   Filename:   lht_layout.css
-
-*/
-
-
-/* HTML and Body styles */
 
 html {
    background: rgb(151, 151, 151);
@@ -34,7 +21,6 @@ body {
 }
 
 
-/* Header styles */
 
 header {
    background: rgb(178, 97, 63);
@@ -45,7 +31,6 @@ header img#logoimg {
    width: 100%;
 }
 
-/* Navigation list styles */
 
 header nav ul {
    width: 100%;
@@ -110,14 +95,12 @@ article p em {
 
 
 
-/* Calendar Style */
 
 div#calendar {
    width: 80%;
    margin: 30px auto 10px;
 }
 
-/* Footer styles */   
 
 footer {
    clear: both;
@@ -154,10 +137,7 @@ footer::after {
    clear: both;
 }
 
-/* ===============================
-   Mobile Styles: 0px to 640px 
-   ===============================
-*/
+
 @media only screen and (max-width: 640px) {
 
    
@@ -203,10 +183,7 @@ footer::after {
 }
 
 
-/* =============================================
-   Tablet and Desktop Styles: greater than 640px
-   =============================================
-*/
+
 @media only screen and (min-width: 641px) {
     
    header nav ul {
